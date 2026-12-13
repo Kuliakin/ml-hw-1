@@ -1,8 +1,5 @@
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
-streamlit
-ydata-profiling
-ipykernel
+pandas==2.3.3
+numpy==2.3.5
+matplotlib==3.10.0
+scikit-learn==1.10.0
+streamlit==1.68.0
